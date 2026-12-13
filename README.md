@@ -4,7 +4,7 @@
 An RC car controlled over Wi-Fi using a Raspberry Pi 4 and a PCA9685 PWM controller. Steering and throttle are controlled through a custom C program over SSH, while an onboard USB webcam provides a live video feed through a web browser.
 
 <p align="center">
-  <img src="full-body.png" width="700">
+  <img src="./full-body.png?v=2" width="700">
 </p>
 
 ## Demonstration
