@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/22cd4f80-fe56-4d8e-a719-6b496e6f30a5
 
 ## Wiring Schematic
 
-![RC Car Wiring](schematic.png)
+![RC Car Wiring](Schematic.png)
 
 The Raspberry Pi communicates with the PCA9685 over I2C using 3.3 V logic. Channel 0 controls the steering servo, and channel 1 controls the ESC.
 
