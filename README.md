@@ -9,7 +9,11 @@ An RC car controlled over Wi-Fi using a Raspberry Pi 4 and a PCA9685 PWM control
 
 ## Demonstration
 
-[Watch the demonstration](rc-car-demo.mp4)
+
+
+https://github.com/user-attachments/assets/22cd4f80-fe56-4d8e-a719-6b496e6f30a5
+
+
 
 ## Hardware
 
